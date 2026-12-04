@@ -3,3 +3,8 @@ input/
 *.hi
 *.o
 .vscode/
+*.pdb
+
+# Added by cargo
+
+/target
